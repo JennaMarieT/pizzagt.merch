@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PizzaGT Product Order</title>
+  <style>
+    body {
+      background: white;
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+      color: black;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      margin-top: 5px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 20px;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    .blue { background: #0077ff; }
+    .red { background: #ff0033; }
+
+    /* BOTTOM-LEFT FOURTHWALL BUTTON */
+    .fourthwall-btn {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: #0077ff;
+      color: white;
+      padding: 14px 18px;
+      border-radius: 10px;
+      font-size: 16px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>PizzaGT Order Form</h1>
+
+  <!-- BOTTOM-LEFT FOURTHWALL BUTTON -->
+  <a class="fourthwall-btn" 
+     href="https://pizzagt-shop.fourthwall.com/collections/all" 
+     target="_blank">
+    View on Fourthwall
+  </a>
+
+  <form action="confirm1.html">
+    <label>Your Name</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <label>Shipping Address</label>
+    <input type="text" required>
+
+    <label>City</label>
+    <input type="text" required>
+
+    <label>State</label>
+    <input type="text" required>
+
+    <label>ZIP Code</label>
+    <input type="text" required>
+
+    <label>Size</label>
+    <select required>
+      <option>XS</option>
+      <option>S</option>
+      <option>M</option>
+      <option>L</option>
+      <option>XL</option>
+    </select>
+
+    <label>Quantity</label>
+    <input type="number" min="1" value="1" required>
+
+    <button class="btn blue" type="submit">NEXT</button>
+    <button class="btn red" type="button" onclick="window.location.href='index.html'">CANCEL</button>
+  </form>
+
+</body>
+</html>
